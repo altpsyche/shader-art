@@ -3,7 +3,7 @@ integrate with the website: todo
 A modular shader system for creating procedural scenes with physically-based rendering, realistic water, terrain, and atmospheric effects.
 
 [![GLSL](https://img.shields.io/badge/GLSL-OpenGL-blue.svg)](https://www.opengl.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 ## Features
 
@@ -221,7 +221,7 @@ shader-art/
 ├── init.frag                # Default shader template
 ├── RaymarchingBase.frag     # Base raymarching utilities
 ├── README.md                # This file
-└── LICENSE                  # MIT License
+└── LICENSE                  # GNU GPL v3.0
 ```
 
 ## Example Scenes
@@ -262,7 +262,7 @@ See `Artworks/Scenes/Ocean/Scene.frag` for the complete implementation.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
